@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Vidraçaria União | Box, espelhos e vidros em Ribeirão Preto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#0e0f13;--ink2:#171921;--led:#ffc15e;--vidro:#e6ecef;--azul:#2b5cff;--tx:#14161c}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Manrope,sans-serif;color:var(--tx);background:var(--vidro);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.05;letter-spacing:-.02em}
+.w{width:min(1160px,100% - 40px);margin:0 auto}
+sec,section{padding:72px 0}
+.bt{display:inline-block;background:var(--led);color:#1a1205;font:700 17px "Space Grotesk",sans-serif;padding:16px 26px;text-decoration:none;border-radius:4px}
+.bt.o{background:none;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.eb{font:700 13px "Space Grotesk";letter-spacing:.16em;text-transform:uppercase;color:#6a4a08;margin-bottom:14px}
+.dk .eb{color:var(--led)}
+.dk{background:var(--ink);color:#e9ecef}
+/* topo */
+header.top{background:var(--ink);color:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:700 19px "Space Grotesk";letter-spacing:.02em}.logo b{color:var(--led)}
+.bar a.tel{color:var(--led);font:700 15px "Space Grotesk";text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .ph{aspect-ratio:4/5;max-height:560px;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .ct{padding:34px 20px 52px}
+.hero h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--led)}
+.hero p.lead{color:#c9ced6;max-width:34em;margin-bottom:26px}
+.nota{display:flex;gap:14px;align-items:center;margin:0 0 26px;color:#fff;font-weight:700}
+.nota .s{color:var(--led);font-size:22px;letter-spacing:2px}
+.nota small{display:block;font-weight:400;color:#aab1bb;font-size:14px}
+.bts{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:640px}.hero .ct{padding:60px 48px 60px max(20px,calc((100vw - 1160px)/2));order:1;align-self:center}.hero .ph{order:2;aspect-ratio:auto;max-height:none}}
+.faixa{background:var(--led);color:#1a1205;padding:18px 0;font:700 15px "Space Grotesk";letter-spacing:.06em;text-transform:uppercase}
+.faixa .w{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-between}
+/* serviços */
+.hd h2{font-size:clamp(32px,7vw,54px);margin-bottom:14px}.hd p{max-width:36em;color:#444b57;margin-bottom:40px}
+.sv{display:grid;gap:0;margin-bottom:28px;background:#fff;border-radius:6px;overflow:hidden}
+.sv .pic{aspect-ratio:4/3}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:24px 22px 28px}.sv .n{font:700 14px "Space Grotesk";color:var(--azul)}
+.sv h3{font-size:28px;margin:6px 0 10px}.sv p{color:#434a56;margin-bottom:18px}
+.lk{font:700 16px "Space Grotesk";color:var(--tx);text-decoration:none;border-bottom:2.5px solid var(--led);padding-bottom:3px}
+@media(min-width:900px){.sv{grid-template-columns:1.1fr 1fr;align-items:stretch}.sv:nth-child(even) .pic{order:2}.sv .pic{aspect-ratio:auto;min-height:420px}.sv .tx{align-self:center;padding:40px 48px}.sv h3{font-size:38px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g{aspect-ratio:1;overflow:hidden;border-radius:4px}.g img{width:100%;height:100%;object-fit:cover}
+.g0,.g5{grid-column:1/-1;aspect-ratio:16/9}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}.g0{grid-column:span 2;aspect-ratio:auto}.g5{grid-column:auto;aspect-ratio:1}}
+/* passos */
+.ps{display:grid;gap:18px;counter-reset:p}
+.ps div{border-top:2px solid var(--led);padding:22px 0 10px}
+.ps b{font:700 54px "Space Grotesk";color:var(--led);display:block;line-height:1}
+.ps h3{font-size:26px;margin:10px 0 8px;color:#fff}.ps p{color:#c0c6cf}
+@media(min-width:900px){.ps{grid-template-columns:repeat(3,1fr);gap:36px}}
+/* frase */
+.fr{background:var(--azul);color:#fff;padding:84px 0}
+.fr p{font:700 clamp(30px,6vw,56px)/1.1 "Space Grotesk";letter-spacing:-.02em;max-width:18em}
+/* avaliações */
+.rvs{display:grid;gap:18px}
+figure{background:#fff;padding:28px 24px;border-radius:6px;border-left:5px solid var(--led)}
+blockquote{font-size:18px;margin-bottom:16px}figcaption{font:700 15px "Space Grotesk"}figcaption span{font-weight:500;color:#5a616d}
+@media(min-width:900px){.rvs{grid-template-columns:1fr 1fr}}
+/* pedido */
+form[data-pedido]{background:var(--ink2);padding:28px 22px;border-radius:6px;max-width:720px}
+fieldset{border:0;padding:0;margin-bottom:20px}legend{font:700 22px "Space Grotesk";margin-bottom:14px;color:#fff}
+fieldset label{display:block;border:1.5px solid #3a3e4a;border-radius:4px;padding:13px 16px;margin-bottom:8px;cursor:pointer;color:#e9ecef}
+fieldset label input{margin-right:10px;accent-color:var(--led)}
+label:has(input[type=checkbox]:checked){background:var(--led);border-color:var(--led);color:#1a1205}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form>label{display:block;margin-bottom:8px;color:#e9ecef}
+form input[type=text]{width:100%;padding:14px;border-radius:4px;border:1.5px solid #3a3e4a;background:#0e0f13;color:#fff;font:inherit;margin-bottom:18px}
+form [data-msg]{background:#0e0f13;padding:14px;border-radius:4px;color:#c9ced6;margin-bottom:18px;font-size:15px}
+form .bt{display:block;text-align:center}
+.pd{display:grid;gap:30px}@media(min-width:900px){.pd{grid-template-columns:.8fr 1.2fr;align-items:start}}
+.pd h2{font-size:clamp(32px,6vw,50px);color:#fff;margin-bottom:14px}.pd p{color:#c0c6cf}
+/* dúvidas */
+details{border-bottom:1px solid #b9c2c8;padding:20px 0}summary{font:700 20px "Space Grotesk";cursor:pointer}details p{margin-top:10px;color:#434a56;max-width:40em}
+/* horário */
+.hr{display:grid;gap:30px}@media(min-width:900px){.hr{grid-template-columns:1fr 1fr}}
+.hr h2{font-size:clamp(30px,6vw,46px);margin-bottom:18px;color:#fff}
+.hr ul{list-style:none;padding:0}.hr li{display:flex;justify-content:space-between;border-bottom:1px solid #2c303b;padding:12px 0;color:#d5dae1}
+.hr address{font-style:normal;color:#d5dae1;margin-bottom:22px}
+footer{background:#07080b;color:#98a0ab;padding:30px 0 100px;font-size:14px}
+.fx{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}.fx.v{transform:none}
+@media(min-width:900px){.fx{display:none}footer{padding-bottom:30px}}
+</style></head><body>
+<header class="top"><div class="w bar"><div class="logo"><b>U</b> Vidraçaria União</div><a class="tel" href="https://wa.me/5516992892225" target="_blank" rel="noopener">(16) 99289-2225</a></div>
+<div class="hero"><div class="ct"><p class="eb" data-abre="0" style="color:var(--led);font:700 13px 'Space Grotesk';letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px">Ribeirão Preto · SP</p>
+<h1 data-abre="1">Box, espelhos e vidros <em>sob medida.</em></h1>
+<p class="lead" data-abre="2">Vidraçaria no Jardim Maria Goretti, em Ribeirão Preto. Manda uma foto do espaço no WhatsApp e peça o seu orçamento.</p>
+<div class="nota" data-abre="3"><span class="s">★★★★★</span><span>5,0 no Google<small>59 avaliações</small></span></div>
+<div class="bts" data-abre="4" data-cta-topo><a data-btn class="bt" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a data-btn class="bt o" href="#servicos">Ver serviços</a></div></div>
+<div class="ph"><img src="img/espelho.jpg" alt="Espelho com LED instalado pela Vidraçaria União"></div></div></header>
+<div class="faixa"><div class="w"><span>Box de banheiro</span><span>Espelhos com LED</span><span>Tampo de mesa</span><span>Fachadas de vidro</span></div></div>
+<section id="servicos"><div class="w"><div class="hd"><p class="eb">O que fazemos</p><h2>Seis tipos de trabalho, todos em vidro.</h2><p>Cada foto abaixo é de um serviço feito pela vidraçaria. Escolha o que você precisa e peça o orçamento direto no WhatsApp.</p></div><article class="sv" data-entra="foto"><div class="pic"><img src="img/box.jpg" alt="Box de banheiro, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Box de banheiro</h3><p>Box de vidro com perfil preto, do chão ao teto. Manda a medida do banheiro e a gente passa o orçamento.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Pedir orçamento</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/espelho.jpg" alt="Espelho com LED, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Espelho com LED</h3><p>Espelho de formato livre com luz de LED na borda, para banheiro, sala, academia ou quarto.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20espelho%20com%20LED." target="_blank" rel="noopener">Pedir orçamento</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/penteadeira.jpg" alt="Espelho de penteadeira, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Espelho de penteadeira</h3><p>Espelho grande com iluminação embutida, pensado junto com a bancada.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20espelho%20para%20penteadeira." target="_blank" rel="noopener">Pedir orçamento</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/mesa.jpg" alt="Tampo de vidro para mesa, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Tampo de vidro para mesa</h3><p>Tampo de vidro liso para mesa de jantar, em cor clara.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20tampo%20de%20vidro%20para%20mesa." target="_blank" rel="noopener">Pedir orçamento</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/banheiro.jpg" alt="Fechamento de banheiro em vidro, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Fechamento de banheiro em vidro</h3><p>Divisória de vidro para banheiro e área de banho amplos, de parede a parede.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20fechamento%20de%20banheiro%20em%20vidro." target="_blank" rel="noopener">Pedir orçamento</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Vidro de fachada e esquadria, trabalho da Vidraçaria União" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Vidro de fachada e esquadria</h3><p>Painéis de vidro em esquadria de metal para fachadas e salões comerciais.</p><a data-btn class="lk" href="https://wa.me/5516992892225?text=Oi%2C%20Vidra%C3%A7aria%20Uni%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20or%C3%A7amento%20de%20vidro%20para%20fachada." target="_blank" rel="noopener">Pedir orçamento</a></div></article></div></section>
+<section class="dk"><div class="w"><div class="hd"><p class="eb">Trabalhos feitos</p><h2 style="color:#fff">Detalhes de quem trabalha com vidro.</h2><p style="color:#c0c6cf">Luz, borda, perfil e acabamento. Alguns dos trabalhos já entregues.</p></div><div class="gal"><div class="g g0"><img src="img/teto.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div><div class="g g1"><img src="img/penteadeira-det.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div><div class="g g2"><img src="img/box-det.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div><div class="g g3"><img src="img/espelho-det.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div><div class="g g4"><img src="img/mesa-det.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div><div class="g g5"><img src="img/banheiro-det.jpg" alt="Trabalho feito pela Vidraçaria União" loading="lazy"></div></div></div></section>
+<section class="dk" style="padding-top:0"><div class="w"><div class="hd"><p class="eb">Como funciona</p><h2 style="color:#fff">Três passos, sem complicação.</h2></div>
+<div class="ps"><div><b>1</b><h3>Mande a mensagem</h3><p>Chame no WhatsApp e conte o que precisa. Uma foto do local ajuda.</p></div><div><b>2</b><h3>Receba o orçamento</h3><p>Com as informações em mãos, a vidraçaria passa o valor do serviço.</p></div><div><b>3</b><h3>Serviço feito</h3><p>Combinado o orçamento, o trabalho é agendado e entregue.</p></div></div></div></section>
+<div class="fr"><div class="w"><p data-palavras>Vidro bem feito é o que dá luz, espaço e acabamento para o ambiente.</p></div></div>
+<section><div class="w"><div class="hd"><p class="eb">Avaliações no Google</p><h2>Quem já contratou, recomenda.</h2><p>Nota 5,0 em 59 avaliações. Estes são comentários de clientes que deram 5 estrelas.</p></div><div class="rvs"><figure data-entra="sobe"><blockquote>Serviço de muita qualidade, impecável e um ótimo atendimento</blockquote><figcaption>Vinicius N. <span>no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>Trabalho excelente, com entrega rápida e ótima qualidade! Sem contar no atendimento e indicações para durabilidade do produto.</blockquote><figcaption>Ellen C. <span>no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>Excelente trabalho!!<br>Ótimo atendimento, preço justo, equipe super preparada..<br>Adoramos..<br>Super indico..</blockquote><figcaption>Elaine S. <span>no Google</span></figcaption></figure><figure data-entra="sobe"><blockquote>Ótimos profissionais, já prestaram vários serviços pra minha casa , empresa e minha família, só fazemos com eles, pontuais, prometem e entregam na data que agebdam, material de qualidade, super indico, mto satisfeita</blockquote><figcaption>Gabriela G. <span>no Google</span></figcaption></figure></div></div></section>
+<section class="dk" id="pedido"><div class="w pd"><div><p class="eb">Orçamento</p><h2>Monte o seu pedido de orçamento.</h2><p>Marque o que precisa, conte o bairro e o que quer fazer. A mensagem já vai pronta para o WhatsApp.</p></div>
+<form data-pedido="5516992892225" data-oi="Oi, Vidraçaria União! Vim pelo site e quero" data-verbo="pedir" data-vazio="pedir um orçamento" data-fim="Pode me passar um orçamento?"><fieldset><legend>O que você precisa?</legend><label><input type="checkbox" value="box de banheiro" checked>box de banheiro</label><label><input type="checkbox" value="espelho com LED">espelho com LED</label><label><input type="checkbox" value="espelho de penteadeira">espelho de penteadeira</label><label><input type="checkbox" value="tampo de vidro para mesa">tampo de vidro para mesa</label><label><input type="checkbox" value="fechamento de banheiro em vidro">fechamento de banheiro em vidro</label><label><input type="checkbox" value="vidro de fachada">vidro de fachada</label></fieldset><label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Jardim Maria Goretti, box para banheiro pequeno"><p data-msg aria-live="polite">Oi, Vidraçaria União! Vim pelo site e quero pedir um orçamento.</p><a data-btn data-envia class="bt" href="https://wa.me/5516992892225" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><div class="hd"><p class="eb">Dúvidas</p><h2>Perguntas rápidas.</h2></div>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (16) 99289-2225. Monte o pedido aqui no site ou mande uma mensagem com foto do local.</p></details>
+<details><summary>Onde vocês ficam?</summary><p>R. Padre Manoel Bernardes, 1016, Jardim Maria Goretti, Ribeirão Preto, SP.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h30 às 17h30. Sábado e domingo fechado.</p></details>
+<details><summary>Quanto custa?</summary><p>O valor depende do serviço e da medida. Pergunte no WhatsApp.</p></details>
+<details><summary>Quais serviços vocês fazem?</summary><p>Box de banheiro, espelhos com LED, espelho de penteadeira, tampo de vidro para mesa, fechamento de banheiro em vidro e vidros de fachada. Para outros pedidos, pergunte no WhatsApp.</p></details></div></section>
+<section class="dk hr-s"><div class="w hr"><div><h2>Horário e endereço</h2><address>R. Padre Manoel Bernardes, 1016<br>Jardim Maria Goretti, Ribeirão Preto, SP<br>14030-280</address><a data-btn class="bt" href="https://wa.me/5516992892225" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sexta</span><span>8h30 às 17h30</span></li><li><span>Sábado</span><span>Fechado</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div></section>
+<footer><div class="w">Vidraçaria União · Ribeirão Preto, SP · (16) 99289-2225</div></footer>
+<a data-btn class="bt fx" href="https://wa.me/5516992892225" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+<script>addEventListener("scroll",()=>document.querySelector(".fx").classList.toggle("v",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
